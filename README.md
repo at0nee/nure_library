@@ -1,1 +1,1 @@
-Initial setup for Library Projec
+Initial setup for Library Project
