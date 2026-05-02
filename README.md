@@ -1,1 +1,1 @@
-# nure_library
+Initial setup for Library Project
